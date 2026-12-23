@@ -1,5 +1,32 @@
 {
   "schema": 1,
   "name": "Multi Engine packages",
-  "packages": []
+  "packages": [
+    {
+      "id": "com.kaybenot.day-night",
+      "displayName": "Day and Night",
+      "description": "A clock of the game world that every player sees the same, a sun and a moon that follow it, and events when day and night begin.",
+      "author": "kaybenot",
+      "category": "Gameplay",
+      "license": "MIT",
+      "keywords": [
+        "time",
+        "sun",
+        "moon",
+        "lighting",
+        "clock"
+      ],
+      "repository": "https://github.com/kaybenot/multi-engine-day-night",
+      "documentation": "https://github.com/kaybenot/multi-engine-day-night/tree/main/Documentation~/en",
+      "publicKey": "ed25519:ac8c2103bb6277111fe21796b00047db0a1cc4efbdd13741f0bebcc4c7ef4d42",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "engine": ">=0.6.0",
+          "url": "https://github.com/kaybenot/multi-engine-day-night/releases/download/v1.0.0/com.kaybenot.day-night-1.0.0.tar.gz",
+          "sha256": "959ae29e5e02f5e2f9a869b72b84bda7323bccdd883890564d4b5e2308c7802a"
+        }
+      ]
+    }
+  ]
 }
